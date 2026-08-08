@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Veyro Collective · Content & Copywriting</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            color: #0b1120;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 2.5rem;
+            padding: 3rem 2.5rem;
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        /* ── HEADER ── */
+        .header {
+            text-align: center;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #f1f5f9;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #0b1120;
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1rem;
+        }
+
+        .header h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            letter-spacing: -1.5px;
+            background: linear-gradient(135deg, #0b1120 0%, #2563eb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .header .tagline {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #475569;
+            margin-top: 0.3rem;
+        }
+
+        .header .tagline span {
+            font-weight: 700;
+            color: #2563eb;
+        }
+
+        /* ── ABOUT ── */
+        .about {
+            text-align: center;
+            padding: 2rem 0 1.5rem 0;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+            color: #334155;
+        }
+
+        .pill-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.6rem 1rem;
+            margin-top: 1.2rem;
+        }
+
+        .pill {
+            background: #eef2ff;
+            color: #2563eb;
+            font-weight: 600;
+            font-size: 0.8rem;
+            padding: 0.35rem 1.2rem;
+            border-radius: 50px;
+            letter-spacing: 0.3px;
+        }
+
+        /* ── SAMPLES ── */
+        .samples {
+            margin: 2.5rem 0 2rem 0;
+        }
+
+        .samples h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.3rem;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        .samples h2 i {
+            color: #2563eb;
+            font-size: 1.6rem;
+        }
+
+        .samples .subhead {
+            color: #64748b;
+            margin-bottom: 1.8rem;
+            font-size: 0.95rem;
+        }
+
+        .sample-card {
+            background: #f8fafc;
+            border-radius: 1.2rem;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.2rem;
+            border-left: 5px solid #2563eb;
+            transition: 0.2s ease;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .sample-card:hover {
+            background: #f1f5f9;
+            transform: translateX(4px);
+        }
+
+        .sample-info {
+            flex: 2;
+            min-width: 200px;
+        }
+
+        .sample-info .title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #0b1120;
+        }
+
+        .sample-info .meta {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-top: 0.15rem;
+        }
+
+        .sample-info .meta i {
+            color: #2563eb;
+            margin-right: 0.3rem;
+        }
+
+        .sample-link {
+            flex: 1;
+            min-width: 140px;
+            text-align: right;
+        }
+
+        .sample-link a {
+            display: inline-block;
+            background: #0b1120;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0.6rem 1.4rem;
+            border-radius: 60px;
+            text-decoration: none;
+            transition: 0.2s ease;
+            white-space: nowrap;
+        }
+
+        .sample-link a:hover {
+            background: #2563eb;
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.4);
+        }
+
+        /* ── PROCESS ── */
+        .process {
+            background: #f8fafc;
+            border-radius: 1.5rem;
+            padding: 2rem 2rem 1.8rem 2rem;
+            margin: 2.5rem 0;
+        }
+
+        .process h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .process h2 i {
+            color: #2563eb;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 1.2rem;
+        }
+
+        .step {
+            background: #fff;
+            padding: 1rem 1.2rem;
+            border-radius: 1rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+        }
+
+        .step .num {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 800;
+            font-size: 0.9rem;
+            width: 30px;
+            height: 30px;
+            line-height: 30px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-bottom: 0.3rem;
+        }
+
+        .step strong {
+            display: block;
+            font-size: 0.95rem;
+        }
+
+        .step small {
+            color: #64748b;
+            font-size: 0.8rem;
+        }
+
+        /* ── CONTACT ── */
+        .contact {
+            text-align: center;
+            padding: 2rem 0 0.5rem 0;
+            border-top: 2px solid #f1f5f9;
+            margin-top: 1rem;
+        }
+
+        .contact h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 0.2rem;
+        }
+
+        .contact .cta-text {
+            color: #475569;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.2rem 2.5rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #0b1120;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        .contact-item i {
+            font-size: 1.3rem;
+            color: #2563eb;
+            width: 1.8rem;
+            text-align: center;
+        }
+
+        .contact-item:hover {
+            color: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .social-group {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1.2rem;
+        }
+
+        .social-group a {
+            color: #475569;
+            font-size: 1.5rem;
+            transition: 0.2s;
+        }
+
+        .social-group a:hover {
+            color: #2563eb;
+            transform: scale(1.15);
+        }
+
+        .footer-note {
+            margin-top: 2rem;
+            font-size: 0.8rem;
+            color: #94a3b8;
+            text-align: center;
+        }
+
+        /* ── RESPONSIVE ── */
+        @media (max-width: 640px) {
+            .container { padding: 1.8rem 1.2rem; }
+            .header h1 { font-size: 2.2rem; }
+            .sample-card { flex-direction: column; align-items: flex-start; gap: 0.8rem; }
+            .sample-link { width: 100%; text-align: left; }
+            .contact-grid { flex-direction: column; align-items: center; gap: 0.8rem; }
+            .steps { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ═══ HEADER ═══ -->
+    <div class="header">
+        <div class="badge">✦ Content &amp; Copywriting</div>
+        <h1>Veyro Collective</h1>
+        <div class="tagline">
+            Words that <span>rank</span> · Stories that <span>sell</span>
+        </div>
+    </div>
+
+    <!-- ═══ ABOUT ═══ -->
+    <div class="about">
+        <p>
+            I help brands turn complex ideas into clear, conversion-driven content. 
+            Whether it's SEO blog posts or high-impact sales copy — I write with 
+            purpose, precision, and personality.
+        </p>
+        <div class="pill-group">
+            <span class="pill">📄 Content Writing</span>
+            <span class="pill">✍️ Copywriting</span>
+            <span class="pill">📈 SEO Strategy</span>
+            <span class="pill">🧠 Brand Voice</span>
+        </div>
+    </div>
+
+    <!-- ═══ SAMPLES ═══ -->
+    <div class="samples">
+        <h2><i class="fa-regular fa-folder-open"></i> Writing Samples</h2>
+        <div class="subhead">3 selected pieces — content &amp; copy</div>
+
+        <!-- Sample 1 -->
+        <div class="sample-card">
+            <div class="sample-info">
+                <div class="title">📄 Sample 1 — SEO Blog Post</div>
+                <div class="meta">
+                    <i class="fa-regular fa-file-lines"></i> Content Writing · Long-form
+                </div>
+            </div>
+            <div class="sample-link">
+                <a href="https://drive.google.com/file/d/1bZhn7chlvrBhAEgJcO9ThQ4IQ1SsJrUQ/view" target="_blank">
+                    <i class="fa-regular fa-eye"></i> View
+                </a>
+            </div>
+        </div>
+
+        <!-- Sample 2 -->
+        <div class="sample-card">
+            <div class="sample-info">
+                <div class="title">📄 Sample 2 — Thought Leadership</div>
+                <div class="meta">
+                    <i class="fa-regular fa-file-lines"></i> Content Writing · Article
+                </div>
+            </div>
+            <div class="sample-link">
+                <a href="https://drive.google.com/file/d/1baAZt3DvGZ69Yw_60JX68zhlXVB0U92e/view" target="_blank">
+                    <i class="fa-regular fa-eye"></i> View
+                </a>
+            </div>
+        </div>
+
+        <!-- Sample 3 -->
+        <div class="sample-card" style="border-left-color: #f97316;">
+            <div class="sample-info">
+                <div class="title">⚡ Sample 3 — Conversion Copy</div>
+                <div class="meta">
+                    <i class="fa-regular fa-bullhorn"></i> Copywriting · Sales / Landing Page
+                </div>
+            </div>
+            <div class="sample-link">
+                <a href="https://drive.google.com/file/d/1N4TFiGB7J-nB8U2R6cMpsyX-4wiHFixl/view" target="_blank">
+                    <i class="fa-regular fa-eye"></i> View
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ PROCESS ═══ -->
+    <div class="process">
+        <h2><i class="fa-regular fa-circle-check"></i> My Process</h2>
+        <div class="steps">
+            <div class="step"><span class="num">1</span><strong>Discovery</strong><small>Learn your brand voice</small></div>
+            <div class="step"><span class="num">2</span><strong>Research</strong><small>Analyze market &amp; competitors</small></div>
+            <div class="step"><span class="num">3</span><strong>Draft</strong><small>First draft in 3–5 days</small></div>
+            <div class="step"><span class="num">4</span><strong>Revise</strong><small>2 rounds of edits included</small></div>
+        </div>
+    </div>
+
+    <!-- ═══ CONTACT ═══ -->
+    <div class="contact">
+        <h2>Let's Work Together</h2>
+        <p class="cta-text">Reach out — I respond within 2 hours.</p>
+
+        <div class="contact-grid">
+            <a href="https://wa.me/2347034861778" target="_blank" class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i> +234 703 486 1778
+            </a>
+            <a href="mailto:veyro.collectivestudio@gmail.com" class="contact-item">
+                <i class="fa-regular fa-envelope"></i> veyro.collectivestudio@gmail.com
+            </a>
+        </div>
+
+        <div class="social-group">
+            <a href="https://instagram.com/veyrocollectivestudio" target="_blank" title="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com/veyro.coll" target="_blank" title="Facebook">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+        </div>
+
+        <div class="footer-note">
+            © 2026 Veyro Collective Studio
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
